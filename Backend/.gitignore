@@ -1,0 +1,26 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+**/application-local.properties
+
+# Java
+**/target/
+
+# React
+**/node_modules/
+**/dist/
+**/build/
+
+# Logs
+*.log
+startup-log.txt
+
+# OS
+.DS_Store
+Thumbs.db

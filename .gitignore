@@ -1,0 +1,30 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Java
+**/target/
+
+# React
+**/node_modules/
+**/dist/
+**/build/
+
+# Logs
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+# Eclipse IDE
+**/.classpath
+**/.project
+**/.settings/
+
+# Local application configuration
+**/application-local.properties
+
+# Old Git history backup - never upload
+.git-history-backup/
