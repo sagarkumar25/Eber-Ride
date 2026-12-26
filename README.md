@@ -299,7 +299,7 @@ Create `application.properties`:
 
 ```properties
 # Database (AWS RDS MySQL)
-spring.datasource.url=jdbc:mysql://your-rds-endpoint:3306/checkpoint
+spring.datasource.url=jdbc:mysql://your-rds-endpoint:3306/eber_ride
 spring.datasource.username=your_username
 spring.datasource.password=your_password
 spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
